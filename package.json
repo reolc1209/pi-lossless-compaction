@@ -1,0 +1,17 @@
+{
+  "name": "pi-lossless-compaction",
+  "version": "0.1.0",
+  "description": "Add a session history pointer to Pi compaction summaries",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "files": ["src", "test", "README.md"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}
